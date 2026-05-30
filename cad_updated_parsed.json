@@ -1,0 +1,1447 @@
+[
+  {
+    "id": "q1",
+    "type": "msq",
+    "text": "Identify the script that always execute on server side",
+    "options": [
+      "Business Rule",
+      "Scheduled jobs",
+      "UI actions",
+      "Script actions"
+    ],
+    "correctAnswers": [
+      0,
+      1,
+      3
+    ]
+  },
+  {
+    "id": "q2",
+    "type": "mcq",
+    "text": "Which one of the following is the fastest way to create and configure a Record Producer?",
+    "options": [
+      "Create a Catalog Category, open the category, and select the Add New Record Producer button",
+      "Use the Record Producer module then add and configure all variables manually",
+      "Open the table in the Table records and select the Add to Service Catalog Related Link",
+      "Open the table\u2019s form, right-click on the form header, and select the Create Record Producer menu item."
+    ],
+    "correctAnswers": [
+      2
+    ]
+  },
+  {
+    "id": "q3",
+    "type": "mcq",
+    "text": "Which one of the following is the baseline behavior of a table in a privately-scoped application?",
+    "options": [
+      "The table and its data are not accessible using web services",
+      "Any Business Rule can read, write, delete, and update from the table",
+      "Only artifacts in the table\u2019s application can read from the table",
+      "All application scopes can read from the table"
+    ],
+    "correctAnswers": [
+      3
+    ]
+  },
+  {
+    "id": "q4",
+    "type": "mcq",
+    "text": "When configuring a module, what does the Override application menu roles configuration option do?",
+    "options": [
+      "Users with the module role but without access to the application menu access the module",
+      "Self-Service users can access the module even though they do not have roles",
+      "Admin is given access to the module even if Access Controls would ordinarily prevent access",
+      "Users with access to the application menu can see the module even if they don\u2019t have the module role"
+    ],
+    "correctAnswers": [
+      0
+    ]
+  },
+  {
+    "id": "q5",
+    "type": "msq",
+    "text": "Which of the following features are available to Global applications? (Choose two.)",
+    "options": [
+      "Automated Test Framework",
+      "Source Control",
+      "Delegated Development",
+      "Flow Designer"
+    ],
+    "correctAnswers": [
+      0,
+      3
+    ]
+  },
+  {
+    "id": "q6",
+    "type": "mcq",
+    "text": "What is a Module?",
+    "options": [
+      "The functionality within an application menu such as opening a page in the content frame or a separate tab or window",
+      "A group of menus, or pages, providing related information and functionality to end-users",
+      "A way of helping users quickly access information and services by filtering the items in the Application Navigator",
+      "A web-based way of providing software to end-users"
+    ],
+    "correctAnswers": [
+      0
+    ]
+  },
+  {
+    "id": "q7",
+    "type": "mcq",
+    "text": "Identify the INCORRECT statement about DELEGATED DEVELOPMENT in servicenow",
+    "options": [
+      "Administrators can grant non-admin users the ability to develop global applications",
+      "Administrators can specify which application file types the developer can access",
+      "Administrators can grant the developer access to script fields",
+      "Administrators can grant the developer access to security records"
+    ],
+    "correctAnswers": [
+      0
+    ]
+  },
+  {
+    "id": "q8",
+    "type": "mcq",
+    "text": "Here is the Business Rule script template: This type of JavaScript function is known as:",
+    "options": [
+      "Constructor",
+      "Scoped",
+      "Anonymous",
+      "Self-invoking"
+    ],
+    "correctAnswers": [
+      3
+    ]
+  },
+  {
+    "id": "q9",
+    "type": "mcq",
+    "text": "What are some of the benefits of extending an existing table such as the Task table when creating a new application?",
+    "options": [
+      "You can repurpose existing fields by simply changing the label.",
+      "Use existing fields with no modifications.",
+      "Existing logic from the parent table will be automatically applied to the new table.",
+      "All of the parent table records are copied to the new table.",
+      "a,b,c,d",
+      "a and b",
+      "b and c",
+      "A, b and c"
+    ],
+    "correctAnswers": [
+      7
+    ]
+  },
+  {
+    "id": "q10",
+    "type": "mcq",
+    "text": "Which method call returns true only if the currently logged in user has the catalog_admin role and in no other case?",
+    "options": [
+      "g_user.hasRole(\u2018catalog_admin\u2019)",
+      "g_user.hasRoleExactly(\u2018catalog_admin\u2019)",
+      "g_user.hasRoleOnly(\u2018catalog_admin\u2019)",
+      "g_user.hasRoleFromList(\u2018catalog_admin\u2019)"
+    ],
+    "correctAnswers": [
+      1
+    ]
+  },
+  {
+    "id": "q11",
+    "type": "mcq",
+    "text": "How must Application Access be configured to prevent all other private application scopes from creating configuration records on an application\u2019s data tables?",
+    "options": [
+      "You must create Access Controls to prevent all other application scopes from creating configuration records on an application\u2019s data tables rather than using Application Access",
+      "Set the Accessible from field value to All application scopes and de-select the Can create option",
+      "Set the Accessible from field value to This application scope only and de-select the Allow access to this table via web services option",
+      "Set the Accessible from field value to This application scope only"
+    ],
+    "correctAnswers": [
+      3
+    ]
+  },
+  {
+    "id": "q12",
+    "type": "mcq",
+    "text": "It is best practice to define the business requirements and the process(es) an application will manage as part of the application development plan. What are some of the considerations to document as part of the business process?",
+    "options": [
+      "Business problem, data input/output, users/stakeholders, and process steps",
+      "Business problem, data input/output, project schedule, and process steps",
+      "Business problem, data input/output, users/stakeholders, and database capacity",
+      "Business problem, users/stakeholders, available licenses, and database capacity"
+    ],
+    "correctAnswers": [
+      0
+    ]
+  },
+  {
+    "id": "q13",
+    "type": "mcq",
+    "text": "To see what scripts, reports, and other application artifacts will be in a published application:",
+    "options": [
+      "Enter the name of the Application in the Global search field",
+      "Open the list of Update Sets for the instance",
+      "Examine the Application Files Related List in the application to be published",
+      "Open the artifact records individually to verify the value in the Application field"
+    ],
+    "correctAnswers": [
+      2
+    ]
+  },
+  {
+    "id": "q14",
+    "type": "mcq",
+    "text": "Application developers configure ServiceNow using industry standard javascript to",
+    "options": [
+      "Enable the right-click to edit the context menus on application in the navigator",
+      "Extend and add functionality",
+      "Customize the organization\u2019s company logo and banner text",
+      "Configure the outgoing email display name"
+    ],
+    "correctAnswers": [
+      1
+    ]
+  },
+  {
+    "id": "q15",
+    "type": "msq",
+    "text": "Which of the following are configured in an email notification?",
+    "options": [
+      "Who will receive the notification",
+      "What content will be in notification",
+      "When to send the notification",
+      "How to send the notification"
+    ],
+    "correctAnswers": [
+      0,
+      1,
+      2
+    ]
+  },
+  {
+    "id": "q16",
+    "type": "mcq",
+    "text": "Which of the following CANNOT be debugged using Field Watcher?",
+    "options": [
+      "Business Rules",
+      "Script Includes",
+      "Client Scripts",
+      "Access controls"
+    ],
+    "correctAnswers": [
+      1
+    ]
+  },
+  {
+    "id": "q17",
+    "type": "msq",
+    "text": "Which of the following is not supported by Flow Designer?",
+    "options": [
+      "Call a subflow from a flow",
+      "Test a flow with rollback",
+      "Use Delegated Developer",
+      "Run a flow from a metricBase trigger",
+      "Automated test framework"
+    ],
+    "correctAnswers": [
+      1,
+      4
+    ]
+  },
+  {
+    "id": "q18",
+    "type": "mcq",
+    "text": "Which of the following statements does NOT apply when extending an existing table?",
+    "options": [
+      "The parent table\u2019s Access Controls are evaluated when determining access to the new table\u2019s records and fields",
+      "The new table inherits the functionality built into the parent table",
+      "The new table inherits all of the fields from the parent table",
+      "You must script and configure all required behaviors"
+    ],
+    "correctAnswers": [
+      3
+    ]
+  },
+  {
+    "id": "q19",
+    "type": "msq",
+    "text": "Which of the following are true for reports in ServiceNow? (Choose three.)",
+    "options": [
+      "Any user can see any report shared with them.",
+      "Can be a graphical representation of data.",
+      "All users can generate reports on any table.",
+      "Can be run on demand by authorized users.",
+      "Can be scheduled to be run and distributed by email."
+    ],
+    "correctAnswers": [
+      1,
+      3,
+      4
+    ]
+  },
+  {
+    "id": "q20",
+    "type": "mcq",
+    "text": "Which of the following is NOT a trigger type in Flow Designer?",
+    "options": [
+      "Outbound Email",
+      "Application",
+      "Record",
+      "Schedule"
+    ],
+    "correctAnswers": [
+      0
+    ]
+  },
+  {
+    "id": "q21",
+    "type": "mcq",
+    "text": "One of the uses of the ServiceNow REST API Explorer is:",
+    "options": [
+      "Practice using REST to interact with public data providers",
+      "Find resources on the web for learning about REST",
+      "Convert SOAP Message functions to REST methods",
+      "Create sample code for sending REST requests to ServiceNow"
+    ],
+    "correctAnswers": [
+      3
+    ]
+  },
+  {
+    "id": "q22",
+    "type": "mcq",
+    "text": "Which platform feature can be used to determine the relationship between a field In an import set table to a field in an existing servicenow table",
+    "options": [
+      "Business Service Management Map",
+      "Transform map",
+      "Data Sources",
+      "CI Relationship builder"
+    ],
+    "correctAnswers": [
+      1
+    ]
+  },
+  {
+    "id": "q23",
+    "type": "mcq",
+    "text": "When configuring an Access Control which has no condition or script, which one of the following statements is NOT true?",
+    "options": [
+      "table.* will grant access to every field in a record",
+      "table.None will grant access to every record on the table",
+      "table.field will grant access to a specific field in a record",
+      "table.id will grant access to a specific record on the table"
+    ],
+    "correctAnswers": [
+      3
+    ]
+  },
+  {
+    "id": "q24",
+    "type": "mcq",
+    "text": "Which source control operation is available from BOTH Studio and the Git Repository?",
+    "options": [
+      "Create Branch",
+      "Apply Remote Changes",
+      "Stash Local Changes",
+      "Edit Repository Configurations"
+    ],
+    "correctAnswers": [
+      0
+    ]
+  },
+  {
+    "id": "q25",
+    "type": "mcq",
+    "text": "When creating new application files in a scoped application, cross scope access is turned on by default in which of the following?",
+    "options": [
+      "REST messages",
+      "Table",
+      "Script Include",
+      "Workflow"
+    ],
+    "correctAnswers": [
+      1
+    ]
+  },
+  {
+    "id": "q26",
+    "type": "mcq",
+    "text": "Which one of the following is true?",
+    "options": [
+      "A UI Policy\u2019s Actions execute before the UI Policy\u2019s Scripts",
+      "The execution order for a UI Policy\u2019s Scripts and Actions is determined at runtime",
+      "A UI Policy\u2019s Scripts execute before the UI Policy\u2019s Actions",
+      "A UI Policy\u2019s Actions and Scripts execute at the same time"
+    ],
+    "correctAnswers": [
+      0
+    ]
+  },
+  {
+    "id": "q27",
+    "type": "mcq",
+    "text": "When evaluating Access Controls, ServiceNow searches and evaluates:",
+    "options": [
+      "Only for matches on the current table",
+      "Only for matches on the current field",
+      "From the most specific match to the most generic match",
+      "From the most generic match to the most specific match"
+    ],
+    "correctAnswers": [
+      2
+    ]
+  },
+  {
+    "id": "q28",
+    "type": "mcq",
+    "text": "Which Report Type(s) can be created by right-clicking on a column header in a table\u2019s list?",
+    "options": [
+      "Bar Chart, Pie Chart, Histogram, and Line",
+      "Bar Chart",
+      "Bar Chart, Pie Chart, and Histogram",
+      "Bar Chart and Pie Chart"
+    ],
+    "correctAnswers": [
+      3
+    ]
+  },
+  {
+    "id": "q29",
+    "type": "mcq",
+    "text": "When working in the Form Designer, configuring the label of a field in a child table changes the label on which table(s)?",
+    "options": [
+      "base table",
+      "child table",
+      "parent table",
+      "all tables."
+    ],
+    "correctAnswers": [
+      1
+    ]
+  },
+  {
+    "id": "q30",
+    "type": "mcq",
+    "text": "In an Email Notification, which one of the following is NOT true for the Weight field?",
+    "options": [
+      "Only Notifications with the highest weight for the same record and recipients are sent",
+      "A Weight value of zero means that no email should be sent",
+      "The Weight value defaults to zero",
+      "A Weight value of zero means the Notification is always sent when the Notification When to send criteria is met"
+    ],
+    "correctAnswers": [
+      1
+    ]
+  },
+  {
+    "id": "q31",
+    "type": "mcq",
+    "text": "Which of the following methods are useful in Access Control scripts?",
+    "options": [
+      "g_user.hasRole() and current.isNewRecord()",
+      "gs.hasRole() and current.isNewRecord()",
+      "g_user.hasRole() and current.isNew()",
+      "gs.hasRole() and current.isNew()"
+    ],
+    "correctAnswers": [
+      1
+    ]
+  },
+  {
+    "id": "q32",
+    "type": "mcq",
+    "text": "Modules must have a Link type. Which one of the following is a list of Link types?",
+    "options": [
+      "List of Records, Separator, Catalog Type, Roles",
+      "Assessment, List of Records, Separator, Timeline Page",
+      "List of Records, Content Page, Order, URL (from arguments:)",
+      "Assessment, List of Records, Content Page, Roles"
+    ],
+    "correctAnswers": [
+      1
+    ]
+  },
+  {
+    "id": "q33",
+    "type": "mcq",
+    "text": "Which of the following is part of client side scripting API",
+    "options": [
+      "workflow.scratchpad",
+      "GlideUser Object (G_user)",
+      "Current and previous objects",
+      "GlideSystem Object(gs)"
+    ],
+    "correctAnswers": [
+      1
+    ]
+  },
+  {
+    "id": "q34",
+    "type": "mcq",
+    "text": "Which objects can you use in a Scheduled Script Execution (Scheduled Job) script?",
+    "options": [
+      "GlideRecord and current",
+      "GlideUser and GlideRecord",
+      "GlideSystem and GlideRecord",
+      "GlideSystem and current"
+    ],
+    "correctAnswers": [
+      2
+    ]
+  },
+  {
+    "id": "q35",
+    "type": "mcq",
+    "text": "Which one of the following is true for GlideUser(g_user) methods?",
+    "options": [
+      "Can be used in Client Scripts and Ui Policies only",
+      "Can be used in Business Rules only",
+      "Can be used in Client scripts, Ui Policies and Ui Actions",
+      "Can be used in Business Rules and Script Includes"
+    ],
+    "correctAnswers": [
+      2
+    ]
+  },
+  {
+    "id": "q36",
+    "type": "mcq",
+    "text": "Which of the following statements is true for the Form Designer?",
+    "options": [
+      "To add a field to the form layout, drag the field from the Fields tab to the desired destination on the form.",
+      "To create a new field on a form\u2019s table, drag the appropriate data type from the Field Types tab to the form and then configure the new field.",
+      "To remove a field from the form layout, hover over the field to enable the Action buttons, and select the Delete (X) button.",
+      "To add a section to the form layout, drag it from the Field Types tab to the desired destination on the form.",
+      "a, b, c, and d",
+      "b, c, and d",
+      "a, b, and d",
+      "a, b, and c"
+    ],
+    "correctAnswers": [
+      7
+    ]
+  },
+  {
+    "id": "q37",
+    "type": "mcq",
+    "text": "Which of the following methods prints a message on a blue background to the top of the current form by default?",
+    "options": [
+      "g_form.addInfoMsg()",
+      "g_form.addInfoMessage()",
+      "g_form.showFieldMessage()",
+      "g_form.showFieldMsg()"
+    ],
+    "correctAnswers": [
+      1
+    ]
+  },
+  {
+    "id": "q38",
+    "type": "mcq",
+    "text": "There is a basic strategy when creating a Utils Script Include. Identify the step that does not belong.",
+    "options": [
+      "Identify the table",
+      "Script the function(s)",
+      "Create a class",
+      "Create a prototype object from the new class"
+    ],
+    "correctAnswers": [
+      0
+    ]
+  },
+  {
+    "id": "q39",
+    "type": "mcq",
+    "text": "In a Business Rule, which one of the following returns true if the currently logged in user has the admin role?",
+    "options": [
+      "g_form.hasRoleExactly(\u2018admin\u2019)",
+      "gs.hasRole(\u2018admin\u2019)",
+      "g_form.hasRole(\u2018admin\u2019)",
+      "g_form.hasRole(\u2018admin\u2019)"
+    ],
+    "correctAnswers": [
+      1
+    ]
+  },
+  {
+    "id": "q40",
+    "type": "mcq",
+    "text": "When a ServiceNow instance requests information from a web service, ServiceNow is the web service:",
+    "options": [
+      "Publisher",
+      "Specialist",
+      "Provider",
+      "Consumer"
+    ],
+    "correctAnswers": [
+      3
+    ]
+  },
+  {
+    "id": "q41",
+    "type": "mcq",
+    "text": "Which of the following objects does a Display Business Rule NOT have access to?",
+    "options": [
+      "previous",
+      "GlideSystem",
+      "g_scratchpad",
+      "current"
+    ],
+    "correctAnswers": [
+      0
+    ]
+  },
+  {
+    "id": "q42",
+    "type": "mcq",
+    "text": "Which one of the following is NOT a method used for logging messages in a server-side script for a privately-scoped application?",
+    "options": [
+      "gs.log()",
+      "gs.error()",
+      "gs.warn()",
+      "gs.debug()"
+    ],
+    "correctAnswers": [
+      0
+    ]
+  },
+  {
+    "id": "q43",
+    "type": "mcq",
+    "text": "What syntax is used in a Record Producer script to access values from Record Producer form fields?",
+    "options": [
+      "producer.field_name",
+      "producer.variable_name",
+      "current.variable_name",
+      "current.field_name"
+    ],
+    "correctAnswers": [
+      1
+    ]
+  },
+  {
+    "id": "q44",
+    "type": "mcq",
+    "text": "Which one of the following is true for a Script Include with a Protection Policy value of Protected?",
+    "options": [
+      "Any user with the protected_edit role can see and edit the Script Include",
+      "The Protection policy option can only be enabled by a user with the admin role",
+      "The Protection Policy is applied only if the glide.app.apply_protection system property value is true",
+      "The Protection Policy is applied only if the application is downloaded from the ServiceNow App store"
+    ],
+    "correctAnswers": [
+      3
+    ]
+  },
+  {
+    "id": "q45",
+    "type": "mcq",
+    "text": "Which one of the following is true regarding Application Scope?",
+    "options": [
+      "All applications are automatically part of the Global scope",
+      "Applications downloaded from 3rd party ServiceNow application developers cannot have naming conflicts",
+      "Any developer can edit any application",
+      "Developers can choose the prefix for a scope\u2019s namespace"
+    ],
+    "correctAnswers": [
+      1
+    ]
+  },
+  {
+    "id": "q46",
+    "type": "mcq",
+    "text": "Which objects can be used in inbound action scripts?",
+    "options": [
+      "Current and event",
+      "Current and email",
+      "Current and producer",
+      "Current and previous"
+    ],
+    "correctAnswers": [
+      1
+    ]
+  },
+  {
+    "id": "q47",
+    "type": "mcq",
+    "text": "Which Application Access configuration field(s) are NOT available if the Can read configuration field is NOT selected?",
+    "options": [
+      "All access to this table via web services",
+      "Can create, Can update, and Can delete",
+      "Can read does not affect the availability of other Application Access fields",
+      "Allow configuration"
+    ],
+    "correctAnswers": [
+      1
+    ]
+  },
+  {
+    "id": "q48",
+    "type": "mcq",
+    "text": "Which one of the following client side script apply to Record Producers",
+    "options": [
+      "Catalog Client scripts and catalog UI Policies",
+      "Ui scripts and Ui actions",
+      "UI scripts and Record producer scripts",
+      "Client scripts and Ui Policies"
+    ],
+    "correctAnswers": [
+      0
+    ]
+  },
+  {
+    "id": "q49",
+    "type": "mcq",
+    "text": "From the list below, identify one reason an application might NOT be a good fit with ServiceNow. The application:",
+    "options": [
+      "Needs workflow to manage processes",
+      "Requires \"as-is\" use of low-level programming libraries",
+      "Requires reporting capabilities",
+      "Uses forms extensively to interact with data"
+    ],
+    "correctAnswers": [
+      1
+    ]
+  },
+  {
+    "id": "q50",
+    "type": "mcq",
+    "text": "Which one of the following is NOT a UI Action type?",
+    "options": [
+      "List choice",
+      "Form button",
+      "List banner button",
+      "Form choice"
+    ],
+    "correctAnswers": [
+      3
+    ]
+  },
+  {
+    "id": "q51",
+    "type": "mcq",
+    "text": "Which one of the following is NOT the purpose of application scoping?",
+    "options": [
+      "Provide a relationship between application artifacts",
+      "Provide a way of tracking the user who developed an application",
+      "Provide a namespace (prefix and scope name) to prevent cross application name collisions",
+      "Provide controls for how scripts from another scope can alter tables in a scoped application"
+    ],
+    "correctAnswers": [
+      1
+    ]
+  },
+  {
+    "id": "q52",
+    "type": "mcq",
+    "text": "Which one of the following is true for a table with the \"Allow configuration\" Application Access option selected?",
+    "options": [
+      "Only the in scope application\u2019s scripts can create Business Rules for the table",
+      "Any user with the application\u2019s user role can modify the application\u2019s scripts",
+      "Out of scope applications can create Business Rules for the table",
+      "Out of scope applications can add new tables to the scoped application"
+    ],
+    "correctAnswers": [
+      2
+    ]
+  },
+  {
+    "id": "q53",
+    "type": "mcq",
+    "text": "When configuring the content of an Email Notification, which syntax should be used to reference the properties of an event triggering the Notification?@",
+    "options": [
+      "${event.<property name>}",
+      "${current.<property name>}",
+      "${property name>.getDisplayValue()}",
+      "${gs.<property name>}"
+    ],
+    "correctAnswers": [
+      0
+    ]
+  },
+  {
+    "id": "q54",
+    "type": "mcq",
+    "text": "A scoped application containing Flow Designer content dedicated to a particular application is called a(n):",
+    "options": [
+      "Spoke",
+      "Bundle",
+      "Action Way",
+      "Flow"
+    ],
+    "correctAnswers": [
+      0
+    ]
+  },
+  {
+    "id": "q55",
+    "type": "mcq",
+    "text": "The source control operation used to store local changes on an instance for later application is called",
+    "options": [
+      "Tag",
+      "Stash",
+      "Update Set",
+      "Branch"
+    ],
+    "correctAnswers": [
+      1
+    ]
+  },
+  {
+    "id": "q56",
+    "type": "mcq",
+    "text": "Which one of the following is NOT required to link a ServiceNow application to a Git repository?",
+    "options": [
+      "Password",
+      "URL",
+      "User name",
+      "Application name"
+    ],
+    "correctAnswers": [
+      3
+    ]
+  },
+  {
+    "id": "q57",
+    "type": "mcq",
+    "text": "When configuring a REST Message, the Endpoint is:",
+    "options": [
+      "The commands to the REST script to stop execution",
+      "The URI of the data to be accessed, queried, or modified",
+      "Information about the format of the returned data",
+      "The response from the provider indicating there is no data to send back"
+    ],
+    "correctAnswers": [
+      1
+    ]
+  },
+  {
+    "id": "q58",
+    "type": "msq",
+    "text": "Which role grants access to source control repository operations such as importing applications from source control or linking an application to source control?",
+    "options": [
+      "Admin",
+      "Source_control",
+      "Git_admin",
+      "Source_comtrol_admin"
+    ],
+    "correctAnswers": [
+      0,
+      1
+    ]
+  },
+  {
+    "id": "q59",
+    "type": "mcq",
+    "text": "Which of the following is not a debugging strategy for client-side scripts?",
+    "options": [
+      "g_form.addInfoMessage()",
+      "Field watcher",
+      "jslog()",
+      "gs.log()"
+    ],
+    "correctAnswers": [
+      3
+    ]
+  },
+  {
+    "id": "q60",
+    "type": "mcq",
+    "text": "If the Create module field is selected when creating a table, what is the new module\u2019s default behavior?",
+    "options": [
+      "Open an empty form so new records can be created",
+      "Open a link to a wiki article with instructions on how to customize the behavior of the new module",
+      "Display an empty homepage for the application",
+      "Display a list of all records from the table"
+    ],
+    "correctAnswers": [
+      3
+    ]
+  },
+  {
+    "id": "q61",
+    "type": "mcq",
+    "text": "How many application menus can an application have?",
+    "options": [
+      "3, one for an application\u2019s user modules, one for an application\u2019s administrator modules, and one for the ServiceNow administrator\u2019s modules",
+      "As many as the application design requires",
+      "2, one for an application\u2019s user modules and one for an application\u2019s administrator modules",
+      "1, which is used for all application modules"
+    ],
+    "correctAnswers": [
+      3
+    ]
+  },
+  {
+    "id": "q62",
+    "type": "mcq",
+    "text": "Creating a user via ATF step for testing roles and groups is",
+    "options": [
+      "Create a user",
+      "Create a role",
+      "Create a group",
+      "Impersonate"
+    ],
+    "correctAnswers": [
+      0
+    ]
+  },
+  {
+    "id": "q63",
+    "type": "mcq",
+    "text": "What is the Workflow context?",
+    "options": [
+      "The business reason or process for which a workflow is designed",
+      "The table for which a workflow is defined plus any condition such as \u201cActive 1\u201d",
+      "It is checked-out workflow which is being edited",
+      "It is generated firm a workflow version , executes and follows transits"
+    ],
+    "correctAnswers": [
+      3
+    ]
+  },
+  {
+    "id": "q64",
+    "type": "mcq",
+    "text": "Which one of the following is not true for modules?",
+    "options": [
+      "Every module must be associated with tables",
+      "Modules open content pages",
+      "Access to modules is controlled with roles",
+      "Every module must be part of an application menu"
+    ],
+    "correctAnswers": [
+      0
+    ]
+  },
+  {
+    "id": "q65",
+    "type": "mcq",
+    "text": "What information does Debug Business Rules(details) show that debug Business rules does not?",
+    "options": [
+      "The must of the business rule evaluation",
+      "Old and New values for field values changed by business rules",
+      "Debugging information for lists as well as forms",
+      "The time at which the business rule executed including milliseconds"
+    ],
+    "correctAnswers": [
+      1
+    ]
+  },
+  {
+    "id": "q66",
+    "type": "mcq",
+    "text": "Which steps are used in business rules without scripts?",
+    "options": [
+      "Set field name and enter messages",
+      "Set field name and generate event",
+      "Set field name and select system log",
+      "Set field name and query into database"
+    ],
+    "correctAnswers": [
+      0
+    ]
+  },
+  {
+    "id": "q67",
+    "type": "msq",
+    "text": "What are the benefits of storing the majority of an application in script?",
+    "options": [
+      "Runs fast",
+      "Only run when called",
+      "The script logic is hidden",
+      "Changes to application logic made at single place"
+    ],
+    "correctAnswers": [
+      1,
+      2,
+      3
+    ]
+  },
+  {
+    "id": "q68",
+    "type": "msq",
+    "text": "When debugging email notification, what must you check on a user record?",
+    "options": [
+      "The value in the notification field must be set to enabled",
+      "The user must not be locked out",
+      "The first name and last name fields must have values",
+      "Active must be true",
+      "The email field must have a value"
+    ],
+    "correctAnswers": [
+      0,
+      3,
+      4
+    ]
+  },
+  {
+    "id": "q69",
+    "type": "mcq",
+    "text": "What are application files in a serviceNow application?",
+    "options": [
+      "An XML export of an application\u2019s table records",
+      "Servicenow artifacts comprising an application",
+      "CSV files containing data imported into an application",
+      "XML exports of an application\u2019s update set"
+    ],
+    "correctAnswers": [
+      1
+    ]
+  },
+  {
+    "id": "q70",
+    "type": "msq",
+    "text": "Which of the following are features of the ServiceNow integration with a git repository?",
+    "options": [
+      "Pull or commit individual application files",
+      "Create tags to permanently link to a version of an application",
+      "Import application files from Git repository",
+      "Commit all local changes for an application to the Git repository"
+    ],
+    "correctAnswers": [
+      1,
+      2,
+      3
+    ]
+  },
+  {
+    "id": "q71",
+    "type": "msq",
+    "text": "Which of the following is true about script Include?",
+    "options": [
+      "Only one function can be stored in a classless script include",
+      "A centralized location  for reusable functions",
+      "A class-less script is callable from client side",
+      "Most are called from client scripts"
+    ],
+    "correctAnswers": [
+      0,
+      1
+    ]
+  },
+  {
+    "id": "q72",
+    "type": "msq",
+    "text": "Identify characteristics of a Record Producer(choose 3)@",
+    "options": [
+      "You can script behaviors of fields in user interface",
+      "All records created using this strategy are inserted into requested item",
+      "They must be scripted",
+      "Each field prompts the user with a question rather than a field label",
+      "Graphics can be include on the user interface"
+    ],
+    "correctAnswers": [
+      0,
+      3,
+      4
+    ]
+  },
+  {
+    "id": "q73",
+    "type": "mcq",
+    "text": "Which of the following is not a way to install an application on ServiceNow instance?",
+    "options": [
+      "Select the copy button on application record",
+      "Download and install a 3rd party application from service Now store",
+      "Download and install an application from service Now share web site",
+      "Install an application from application repository"
+    ],
+    "correctAnswers": [
+      0
+    ]
+  },
+  {
+    "id": "q74",
+    "type": "mcq",
+    "text": "True about application picker and application scope",
+    "options": [
+      "Select a global in application picker sets the application scope to incident",
+      "Select an application from the appliction picker sets the application scope"
+    ],
+    "correctAnswers": [
+      1
+    ]
+  },
+  {
+    "id": "q75",
+    "type": "mcq",
+    "text": "Which of the following is not a caller access field option?",
+    "options": [
+      "Caller tracking",
+      "Caller restriction",
+      "Caller permission",
+      "none"
+    ],
+    "correctAnswers": [
+      2
+    ]
+  },
+  {
+    "id": "q76",
+    "type": "mcq",
+    "text": "Which of the following is true about deleting field from table?",
+    "options": [
+      "User defined non inherited field can be deleted",
+      "Any field on the table can be deleted",
+      "Table record is deleted when a field is deleted",
+      "Inherited field can be deleted"
+    ],
+    "correctAnswers": [
+      0
+    ]
+  },
+  {
+    "id": "q77",
+    "type": "mcq",
+    "text": "In servicenow studio once an application is linked to source control if default branch is set. What is the default value of it?",
+    "options": [
+      "Master",
+      "sn_instance/<instance_name>",
+      "sn_instance/master",
+      "<instance-name>"
+    ],
+    "correctAnswers": [
+      1
+    ]
+  },
+  {
+    "id": "q78",
+    "type": "mcq",
+    "text": "Modified client script APIs",
+    "options": [
+      "GlideAjax",
+      "g_form",
+      "GlideDialogWindow()",
+      "All"
+    ],
+    "correctAnswers": [
+      3
+    ]
+  },
+  {
+    "id": "q79",
+    "type": "msq",
+    "text": "Notifications are sent out by the ---------------- to the reviewers group when",
+    "options": [
+      "A push requires code review",
+      "A user cancels a push"
+    ],
+    "correctAnswers": [
+      0,
+      1
+    ]
+  },
+  {
+    "id": "q80",
+    "type": "mcq",
+    "text": "A table X is created with 3 fields >>> x3 only (Same as 83)",
+    "options": [],
+    "correctAnswers": []
+  },
+  {
+    "id": "q81",
+    "type": "msq",
+    "text": "Why create custom application?",
+    "options": [
+      "To replace outdated, inadequate custom business application and processes",
+      "To extend service delivery and management to all enterprise departments",
+      "To extend the value of servicenow"
+    ],
+    "correctAnswers": [
+      0,
+      1,
+      2
+    ]
+  },
+  {
+    "id": "q82",
+    "type": "mcq",
+    "text": "Table.None -> Admin and ITIL Table.* -> Admin Table.U_field_3 -> ITIL What ITIL can see? >>>>> Field 3 only Same as Qn. 80",
+    "options": [],
+    "correctAnswers": []
+  },
+  {
+    "id": "q83",
+    "type": "msq",
+    "text": "Which option available feature in studio?",
+    "options": [
+      "Search control",
+      "Push to source control"
+    ],
+    "correctAnswers": [
+      0,
+      1
+    ]
+  },
+  {
+    "id": "q84",
+    "type": "msq",
+    "text": "Service now can export the data of file types?",
+    "options": [
+      "Excel",
+      "CSV",
+      "REST",
+      "SOAP API data"
+    ],
+    "correctAnswers": [
+      0,
+      1,
+      2,
+      3
+    ]
+  },
+  {
+    "id": "q85",
+    "type": "mcq",
+    "text": "Method used for sysId >>> gs.getUserId()",
+    "options": [],
+    "correctAnswers": []
+  },
+  {
+    "id": "q86",
+    "type": "mcq",
+    "text": "Method used for system property >>> gs.getProperty()",
+    "options": [],
+    "correctAnswers": []
+  },
+  {
+    "id": "q87",
+    "type": "mcq",
+    "text": "Task table is  >>>> Parent table, Base table",
+    "options": [],
+    "correctAnswers": []
+  },
+  {
+    "id": "q88",
+    "type": "mcq",
+    "text": "Which of the following is not a way for data to be entered into servicenow application",
+    "options": [
+      "Java package call"
+    ],
+    "correctAnswers": [
+      0
+    ]
+  },
+  {
+    "id": "q89",
+    "type": "msq",
+    "text": "Table creation option",
+    "options": [
+      "Extend the table",
+      "Make From scratch",
+      "Upload spreadsheet"
+    ],
+    "correctAnswers": [
+      0,
+      1,
+      2
+    ]
+  },
+  {
+    "id": "q90",
+    "type": "mcq",
+    "text": "Which of the following method creates response body in resource script",
+    "options": [
+      "setBody"
+    ],
+    "correctAnswers": [
+      0
+    ]
+  },
+  {
+    "id": "q91",
+    "type": "mcq",
+    "text": "When selecting data type for a field that will be displayed on the form which of the following statement is not correct?",
+    "options": [
+      "Use the data type to enter the data and time of the day"
+    ],
+    "correctAnswers": [
+      0
+    ]
+  },
+  {
+    "id": "q92",
+    "type": "mcq",
+    "text": "Available activities are displayed in which tab in workflow editor pallette?",
+    "options": [
+      "Custom, core, packs"
+    ],
+    "correctAnswers": [
+      0
+    ]
+  },
+  {
+    "id": "q93",
+    "type": "mcq",
+    "text": "Using update set can we access for medication in SDLC artifacts? Ans \u2013true",
+    "options": [],
+    "correctAnswers": []
+  },
+  {
+    "id": "q94",
+    "type": "mcq",
+    "text": "Record producer directly added to mobile catalog? Ans \u2013false",
+    "options": [],
+    "correctAnswers": []
+  },
+  {
+    "id": "q95",
+    "type": "mcq",
+    "text": "which of the following is correct? ANS: get( ), _query( ), query( )",
+    "options": [],
+    "correctAnswers": []
+  },
+  {
+    "id": "q96",
+    "type": "mcq",
+    "text": "In SOAP message, which syntax indicates a variable when the function is called \u2013",
+    "options": [
+      "ANS: ${variable_name}"
+    ],
+    "correctAnswers": [
+      0
+    ]
+  },
+  {
+    "id": "q97",
+    "type": "mcq",
+    "text": "What is the best UX format to use for LISTS & Forms",
+    "options": [
+      "Forms",
+      "Lists",
+      "Classic",
+      "Standard"
+    ],
+    "correctAnswers": [
+      2
+    ]
+  },
+  {
+    "id": "q98",
+    "type": "mcq",
+    "text": "Which of the following is a benefit of creating an application properties page for each application you develop? application\u2019s behavior without modifying application artifacts",
+    "options": [
+      "Ans. Application properties allow a developer or admin to make changes to an"
+    ],
+    "correctAnswers": [
+      0
+    ]
+  },
+  {
+    "id": "q99",
+    "type": "mcq",
+    "text": "Which is not an example of when an application might use Scheduled script execution?",
+    "options": [
+      "Ans. The application needs to run a client side script at the same time everyday"
+    ],
+    "correctAnswers": [
+      0
+    ]
+  },
+  {
+    "id": "q100",
+    "type": "mcq",
+    "text": "For application, there is a configuration option called \u201cAllow Access to the table via web services\u201d, which is true? permissions to access the table\u2019s records",
+    "options": [
+      "Ans. The users performing the query via web services which have the correct"
+    ],
+    "correctAnswers": [
+      0
+    ]
+  },
+  {
+    "id": "q101",
+    "type": "mcq",
+    "text": "Which is true for below : g_user.hasRole(\u2018x_my_app_user\u2019) The method returns true only if the logged user has the \u2018x_my_app_user\u2019 role",
+    "options": [
+      "Ans."
+    ],
+    "correctAnswers": [
+      0
+    ]
+  },
+  {
+    "id": "q102",
+    "type": "mcq",
+    "text": "Which one of the following database operations cannot be controlled with Application? Query",
+    "options": [
+      "Ans ."
+    ],
+    "correctAnswers": [
+      0
+    ]
+  },
+  {
+    "id": "q103",
+    "type": "mcq",
+    "text": "When creating an application through Guided Application Creator,which is not true?",
+    "options": [
+      "Extend a table",
+      "Create table from template",
+      "Upload spreadsheet",
+      "Create table from scratch"
+    ],
+    "correctAnswers": [
+      1
+    ]
+  },
+  {
+    "id": "q104",
+    "type": "mcq",
+    "text": "How does ServiceNow match inbound email to existing records Watermark",
+    "options": [
+      "Ans."
+    ],
+    "correctAnswers": [
+      0
+    ]
+  },
+  {
+    "id": "q105",
+    "type": "mcq",
+    "text": "Which table stores the tacking of user access to restricted applications-> Ans. Restricted Call access Table",
+    "options": [],
+    "correctAnswers": []
+  },
+  {
+    "id": "q106",
+    "type": "mcq",
+    "text": "What is used to guide you when creating an application in initial stage.",
+    "options": [
+      "Guided Application Tour    b) Guided App creator    c) Studio"
+    ],
+    "correctAnswers": []
+  },
+  {
+    "id": "q107",
+    "type": "mcq",
+    "text": "What are features of g_scratchpad? (Any Two)",
+    "options": [
+      "Used to pass value from Server Side to client side",
+      "Not available in mobile platform",
+      "Has built in constructor & class",
+      "Has default property to pass value from client side"
+    ],
+    "correctAnswers": []
+  },
+  {
+    "id": "q108",
+    "type": "mcq",
+    "text": "Which is not true for Flow designer?",
+    "options": [
+      "Can be called from sub flow      b) Can be used as \"Run as\"    c) Can be used in stages",
+      "Can be used from catalog item"
+    ],
+    "correctAnswers": []
+  },
+  {
+    "id": "q109",
+    "type": "mcq",
+    "text": "what is true for GAC",
+    "options": [
+      "Welcome screen appears   b)scope is global by default c)scope changes to scoped application"
+    ],
+    "correctAnswers": []
+  }
+]
